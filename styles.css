@@ -937,3 +937,44 @@ section { scroll-margin-top: 96px; }
   .article-body h2 { font-size: 24px; }
   .article-cta { padding: var(--s5) var(--s3); }
 }
+
+/* ---------- categories + article sections ---------- */
+.chip {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: var(--r-sm);
+  background: var(--fill);
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.7;
+  white-space: nowrap;
+}
+
+.article-item-top,
+.teaser-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: var(--s1);
+}
+.article-item-top .article-item-date,
+.teaser-top .teaser-date { margin-bottom: 0; }
+
+.article-body .a-sec > h2 { margin-top: var(--s5); }
+.article-body .a-sec.a-safety {
+  margin-top: var(--s5);
+  padding: var(--s4);
+  background: var(--fill);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--navy);
+  border-radius: var(--r-sm);
+}
+.article-body .a-sec.a-safety > h2 { margin-top: 0; }
+.article-body .a-sec.a-safety > *:last-child { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  .article-body .a-sec.a-safety { padding: var(--s3); }
+  .chip { font-size: 13px; }
+}
