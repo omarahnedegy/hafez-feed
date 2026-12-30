@@ -649,6 +649,12 @@ section { scroll-margin-top: 96px; }
 
 .mobile-cta { display: none; }
 
+/* شعار أصغر حين يضيق الرأس */
+
+@media (max-width: 1100px) {
+  .brand img { height: 44px; }
+}
+
 /* ---------- الهاتف ---------- */
 
 @media (max-width: 900px) {
