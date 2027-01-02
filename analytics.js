@@ -215,9 +215,13 @@
     box.setAttribute('aria-label', 'إحصائيات الاستخدام');
 
     var text = document.createElement('p');
-    text.textContent =
-      'نستخدم إحصائيات مجهولة: معرّف عشوائي في متصفحك لمعرفة عدد الزوار ومن أين جاءوا، ' +
-      'وأي صفحة تُفتح، وكم واحد يضغط تنزيل. لا بيانات صحية، ولا إعلانات، ولا تتبع على مواقع أخرى.';
+    text.textContent = 'نستخدم إحصائيات مجهولة لتحسين الموقع.';
+    var detail = document.createElement('a');
+    detail.className = 'consent-link';
+    detail.href = '/privacy.html';
+    detail.textContent = 'سياسة الخصوصية';
+    text.appendChild(document.createTextNode(' '));
+    text.appendChild(detail);
 
     var yes = document.createElement('button');
     yes.type = 'button';

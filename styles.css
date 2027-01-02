@@ -1013,3 +1013,5 @@ section { scroll-margin-top: 96px; }
   .consent p { flex: 1 1 auto; }
   .consent-actions { flex: 0 0 auto; }
 }
+
+.consent-link { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; font-size: 13px; }
