@@ -215,7 +215,7 @@
     box.setAttribute('aria-label', 'إحصائيات الاستخدام');
 
     var text = document.createElement('p');
-    text.textContent = 'نستخدم إحصائيات مجهولة لتحسين الموقع.';
+    text.textContent = 'بنستخدم كوكيز وتقنيات مشابهة لتحسين تجربتك على الموقع.';
     var detail = document.createElement('a');
     detail.className = 'consent-link';
     detail.href = '/privacy.html';
